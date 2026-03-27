@@ -44,9 +44,9 @@ function RTL() {
   const [, dispatch] = useMaterialUIController();
   const { sales, tasks } = reportsLineChartData;
 
-  // Changing the direction to rtl
+  // Changing the direction to ltr
   useEffect(() => {
-    setDirection(dispatch, "rtl");
+    setDirection(dispatch, "ltr");
 
     return () => setDirection(dispatch, "ltr");
   }, []);
@@ -61,12 +61,12 @@ function RTL() {
               <ComplexStatisticsCard
                 color="dark"
                 icon="weekend"
-                title="أموال اليوم"
+                title="Today's Money"
                 count={281}
                 percentage={{
                   color: "success",
                   amount: "+55%",
-                  label: "من الأسبوع الماضي",
+                  label: "from last week",
                 }}
               />
             </MDBox>
@@ -75,12 +75,12 @@ function RTL() {
             <MDBox mb={1.5}>
               <ComplexStatisticsCard
                 icon="leaderboard"
-                title="مستخدمو اليوم"
+                title="Today's Users"
                 count="2,300"
                 percentage={{
                   color: "success",
                   amount: "+3%",
-                  label: "من الأسبوع الماضي",
+                  label: "from last week",
                 }}
               />
             </MDBox>
@@ -90,12 +90,12 @@ function RTL() {
               <ComplexStatisticsCard
                 color="success"
                 icon="store"
-                title="عملاء جدد"
+                title="New Clients"
                 count="34k"
                 percentage={{
                   color: "success",
                   amount: "+1%",
-                  label: "من الشهر الماضي",
+                  label: "from last month",
                 }}
               />
             </MDBox>
@@ -105,12 +105,12 @@ function RTL() {
               <ComplexStatisticsCard
                 color="primary"
                 icon="person_add"
-                title="مبيعات"
+                title="Sales"
                 count="+91"
                 percentage={{
                   color: "success",
                   amount: "",
-                  label: "مقارنة بيوم أمس",
+                  label: "compared to yesterday",
                 }}
               />
             </MDBox>
@@ -122,9 +122,9 @@ function RTL() {
               <MDBox mb={3}>
                 <ReportsBarChart
                   color="info"
-                  title="مشاهدات الموقع"
-                  description="آخر أداء للحملة"
-                  date="الحملة أرسلت قبل يومين"
+                  title="Website Views"
+                  description="last campaign performance"
+                  date="campaign sent 2 days ago"
                   chart={reportsBarChartData}
                 />
               </MDBox>
@@ -133,13 +133,13 @@ function RTL() {
               <MDBox mb={3}>
                 <ReportsLineChart
                   color="success"
-                  title="المبيعات اليومية"
+                  title="Sales Overview"
                   description={
                     <>
-                      (<strong>+15%</strong>) زيادة في مبيعات اليوم..
+                      (<strong>+15%</strong>) increase in daily sales..
                     </>
                   }
-                  date="تم التحديث منذ 4 دقائق"
+                  date="updated 4 minutes ago"
                   chart={sales}
                 />
               </MDBox>
@@ -148,9 +148,9 @@ function RTL() {
               <MDBox mb={3}>
                 <ReportsLineChart
                   color="dark"
-                  title="المهام المكتملة"
-                  description="آخر أداء للحملة"
-                  date="تم تحديثه للتو"
+                  title="Completed Tasks"
+                  description="last campaign performance"
+                  date="just updated"
                   chart={tasks}
                 />
               </MDBox>

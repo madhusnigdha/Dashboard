@@ -37,8 +37,8 @@ import team3 from "assets/images/team-3.jpg";
 import team4 from "assets/images/team-4.jpg";
 
 export default function data() {
-  const avatars = (أعضاء) =>
-    أعضاء.map(([image, name]) => (
+  const avatars = (members) =>
+    members.map(([image, name]) => (
       <Tooltip key={name} title={name} placeholder="bottom">
         <MDAvatar
           src={image}
@@ -73,16 +73,16 @@ export default function data() {
 
   return {
     columns: [
-      { Header: "المشروع", accessor: "المشروع", width: "45%", align: "left" },
-      { Header: "أعضاء", accessor: "أعضاء", width: "10%", align: "left" },
-      { Header: "ميزانية", accessor: "ميزانية", align: "center" },
-      { Header: "إكمال", accessor: "إكمال", align: "center" },
+      { Header: "Project", accessor: "project", width: "45%", align: "left" },
+      { Header: "Members", accessor: "members", width: "10%", align: "left" },
+      { Header: "Budget", accessor: "budget", align: "center" },
+      { Header: "Completion", accessor: "completion", align: "center" },
     ],
 
     rows: [
       {
-        المشروع: <Company image={logoXD} name="إصلاح أخطاء النظام الأساسي" />,
-        أعضاء: (
+        project: <Company image={logoXD} name="Fix Platform Bugs" />,
+        members: (
           <MDBox display="flex" py={1}>
             {avatars([
               [team1, "Ryan Tompson"],
@@ -92,20 +92,20 @@ export default function data() {
             ])}
           </MDBox>
         ),
-        ميزانية: (
+        budget: (
           <MDTypography variant="caption" color="text" fontWeight="medium">
             $14,000
           </MDTypography>
         ),
-        إكمال: (
+        completion: (
           <MDBox width="8rem" textAlign="left">
             <MDProgress value={60} color="info" variant="gradient" label={false} />
           </MDBox>
         ),
       },
       {
-        المشروع: <Company image={logoAtlassian} name="أضف مسار التقدم إلى التطبيق الداخلي" />,
-        أعضاء: (
+        project: <Company image={logoAtlassian} name="Add Progress Track" />,
+        members: (
           <MDBox display="flex" py={1}>
             {avatars([
               [team2, "Romina Hadid"],
@@ -113,20 +113,20 @@ export default function data() {
             ])}
           </MDBox>
         ),
-        ميزانية: (
+        budget: (
           <MDTypography variant="caption" color="text" fontWeight="medium">
             $3,000
           </MDTypography>
         ),
-        إكمال: (
+        completion: (
           <MDBox width="8rem" textAlign="left">
             <MDProgress value={10} color="info" variant="gradient" label={false} />
           </MDBox>
         ),
       },
       {
-        المشروع: <Company image={logoSlack} name="إصلاح أخطاء النظام الأساسي" />,
-        أعضاء: (
+        project: <Company image={logoSlack} name="Fix Platform Bugs" />,
+        members: (
           <MDBox display="flex" py={1}>
             {avatars([
               [team1, "Ryan Tompson"],
@@ -134,20 +134,20 @@ export default function data() {
             ])}
           </MDBox>
         ),
-        ميزانية: (
+        budget: (
           <MDTypography variant="caption" color="text" fontWeight="medium">
-            غير مضبوط
+            Not set
           </MDTypography>
         ),
-        إكمال: (
+        completion: (
           <MDBox width="8rem" textAlign="left">
             <MDProgress value={100} color="success" variant="gradient" label={false} />
           </MDBox>
         ),
       },
       {
-        المشروع: <Company image={logoSpotify} name="إطلاق تطبيق الهاتف المحمول الخاص بنا" />,
-        أعضاء: (
+        project: <Company image={logoSpotify} name="Launch Mobile App" />,
+        members: (
           <MDBox display="flex" py={1}>
             {avatars([
               [team4, "Jessica Doe"],
@@ -157,38 +157,38 @@ export default function data() {
             ])}
           </MDBox>
         ),
-        ميزانية: (
+        budget: (
           <MDTypography variant="caption" color="text" fontWeight="medium">
             $20,500
           </MDTypography>
         ),
-        إكمال: (
+        completion: (
           <MDBox width="8rem" textAlign="left">
             <MDProgress value={100} color="success" variant="gradient" label={false} />
           </MDBox>
         ),
       },
       {
-        المشروع: <Company image={logoJira} name="أضف صفحة التسعير الجديدة" />,
-        أعضاء: (
+        project: <Company image={logoJira} name="Add New Pricing Page" />,
+        members: (
           <MDBox display="flex" py={1}>
             {avatars([[team4, "Jessica Doe"]])}
           </MDBox>
         ),
-        ميزانية: (
+        budget: (
           <MDTypography variant="caption" color="text" fontWeight="medium">
             $500
           </MDTypography>
         ),
-        إكمال: (
+        completion: (
           <MDBox width="8rem" textAlign="left">
             <MDProgress value={25} color="info" variant="gradient" label={false} />
           </MDBox>
         ),
       },
       {
-        المشروع: <Company image={logoInvesion} name="إعادة تصميم متجر جديد على الإنترنت" />,
-        أعضاء: (
+        project: <Company image={logoInvesion} name="Redesign Online Shop" />,
+        members: (
           <MDBox display="flex" py={1}>
             {avatars([
               [team1, "Ryan Tompson"],
@@ -196,12 +196,12 @@ export default function data() {
             ])}
           </MDBox>
         ),
-        ميزانية: (
+        budget: (
           <MDTypography variant="caption" color="text" fontWeight="medium">
             $2,000
           </MDTypography>
         ),
-        إكمال: (
+        completion: (
           <MDBox width="8rem" textAlign="left">
             <MDProgress value={40} color="info" variant="gradient" label={false} />
           </MDBox>
